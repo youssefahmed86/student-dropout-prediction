@@ -1,0 +1,45 @@
+{
+ "environment": {
+  "python": "3.13.18",
+  "spark": "4.2.1",
+  "cores": 2,
+  "ram_gb": 13.6,
+  "seed": 42,
+  "shuffle_partitions": 8,
+  "driver_memory": "4g"
+ },
+ "cutoff_day": 30,
+ "click_rows": 10655280,
+ "identical_click_rows": 787170,
+ "shared_key_click_rows": 3810465,
+ "raw_MB": 464.36999999999995,
+ "enrolments": 27356,
+ "later_dropouts": 4941,
+ "split": {
+  "test": 5337,
+  "validation": 4478,
+  "train": 17541
+ },
+ "cutoffs": {
+  "baseline": 0.17499999999999996,
+  "spark_lr": 0.5449999999999999,
+  "spark_rf": 0.46499999999999997
+ },
+ "train_seconds": {
+  "spark_lr": 18.1,
+  "spark_rf": 34.3
+ },
+ "shap_base": 0.5012739374384689,
+ "modules": [
+  "AAA",
+  "BBB",
+  "CCC",
+  "DDD",
+  "EEE",
+  "FFF",
+  "GGG"
+ ],
+ "jobs": 214,
+ "stages": 287,
+ "tasks": 410
+}

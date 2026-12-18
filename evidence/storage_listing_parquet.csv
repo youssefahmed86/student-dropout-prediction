@@ -1,0 +1,11 @@
+folder,size_MB,part_files
+bronze/assessments,0.0,1
+bronze/courses,0.0,1
+bronze/studentAssessment,0.7,2
+bronze/studentInfo,0.2,1
+bronze/studentRegistration,0.2,1
+bronze/studentVle,33.0,4
+bronze/vle,0.0,1
+gold/student_features,1.1,2
+silver/enrolments,0.2,1
+silver/rejected,0.1,1

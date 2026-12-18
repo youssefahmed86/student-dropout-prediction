@@ -1,0 +1,5 @@
+reason,count
+bad data: has a leaving date but did not withdraw,9
+out of scope: left by day 30,5119
+out of scope: joined after day 30,16
+bad data: withdrawn but no date,93

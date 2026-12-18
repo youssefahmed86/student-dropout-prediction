@@ -1,0 +1,5 @@
+model,cutoff,accuracy,precision,recall,f1,balanced_accuracy,roc_auc,pr_auc,recall_top20pct
+Always answer 'No',,0.823,0.0,0.0,0.0,0.5,0.5,0.177,0.0
+"Baseline: Pandas + logistic regression, 5 basic features",0.175,0.554,0.222,0.609,0.325,0.576,0.602,0.237,0.274
+"Spark logistic regression, all features",0.545,0.696,0.291,0.505,0.37,0.621,0.683,0.319,0.396
+"Proposed: Spark random forest, all features",0.465,0.676,0.297,0.615,0.401,0.652,0.701,0.34,0.41
